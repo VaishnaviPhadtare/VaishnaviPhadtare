@@ -33,8 +33,16 @@ I enjoy building reliable backend systems, scalable applications, and AI-powered
 | Testing & observability | JUnit, Mockito, Maven, Grafana |
 | AI | LLM applications, Agentic AI, Claude, Model Context Protocol (MCP) |
 
-## Selected project
+## Featured projects
 
-**AI-Based Image Captioning for Assistive Vision**
+### [PantryPulse](https://github.com/gbw30/PantryPulse) | Gator Hack V, October 2026
+
+A collaborative decision-support application that explores how food banks can forecast shortages and compare fair allocation plans using simulated inventory and demand data.
+
+- **My contributions:** Implemented operational inventory and allocation APIs with database integration, baseline forecast job persistence and forecast endpoints, and the foundations for frozen allocation scenarios.
+- **Project stack:** Python, FastAPI, PostgreSQL, Next.js, React, OR-Tools.
+- [View my contributions (8 commits)](https://github.com/gbw30/PantryPulse/commits?author=VaishnaviPhadtare)
+
+### AI-Based Image Captioning for Assistive Vision
 
 Built an image captioning system with ResNet-50 and LSTM, using GloVe embeddings and beam search for caption generation. Integrated a Flask backend and Angular interface for real-time inference.
